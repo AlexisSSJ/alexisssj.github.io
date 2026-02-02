@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiencia | Uriel Alexis Luna López</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific styles for timeline */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            padding: 2rem;
+            position: relative;
+            border-left: 2px solid var(--glass-border);
+            margin-left: 20px;
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 35px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            box-shadow: 0 0 10px var(--primary-color);
+        }
+
+        .role-date {
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .role-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .company-name {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .role-desc {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        .role-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .page-header {
+            padding-top: 120px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">URIEL.</a>
+            <div class="nav-links">
+                <a href="index.html#about">Sobre Mí</a>
+                <a href="experience.html" style="color: var(--primary-color);">Experiencia</a>
+                <a href="index.html#projects">Proyectos</a>
+                <a href="index.html#contact">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header container hidden">
+        <h1 class="section-title">Mi Trayectoria</h1>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">
+            Un recorrido por mi experiencia profesional en el sector financiero, desarrollo de software y ciencia de
+            datos.
+        </p>
+    </header>
+
+    <!-- Timeline Section -->
+    <section class="container" style="padding-top: 0;">
+        <div class="timeline">
+
+            <!-- Experience 1 (New) -->
+            <div class="timeline-item glass hidden">
+                <span class="role-date">Ago. 2025 - Presente</span>
+                <h3 class="role-title">Analista Especializado en Reservas Técnicas</h3>
+                <div class="company-name">Agroasemex</div>
+                <p class="role-desc">
+                    Responsable del cálculo de reservas técnicas y desarrollo de planes de pensiones.
+                    Optimización de flujos de datos y reportes regulatorios.
+                </p>
+                <ul style="color: var(--text-muted); padding-left: 1.2rem; margin-bottom: 1rem;">
+                    <li>Optimización de procesos de cálculo de reservas mediante KNIME.</li>
+                    <li>Revisión y validación de reportes mensuales para la CNSF.</li>
+                    <li>Cálculo de estimaciones BEL para reservas de vida y daños.</li>
+                </ul>
+                <div class="role-tags">
+                    <span class="skill-tag" style="font-size: 0.8rem;">Reservas Técnicas</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">KNIME</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">CNSF</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Actuaría</span>
+                </div>
+            </div>
+
+            <!-- Experience 1 -->
+            <div class="timeline-item glass hidden">
+                <span class="role-date">Anterior</span>
+                <h3 class="role-title">Actuario - Prevención de Fraude</h3>
+                <div class="company-name">Santander</div>
+                <p class="role-desc">
+                    Especialista en gestión de riesgos y prevención de fraude en el sector financiero.
+                    Responsable del análisis de datos transaccionales, detección de patrones anómalos y optimización de
+                    estrategias de seguridad.
+                </p>
+                <ul style="color: var(--text-muted); padding-left: 1.2rem; margin-bottom: 1rem;">
+                    <li>Análisis de grandes volúmenes de datos para identificar tendencias de fraude.</li>
+                    <li>Colaboración en la mejora de modelos de riesgo operativo.</li>
+                    <li>Uso de herramientas analíticas para la toma de decisiones basada en datos.</li>
+                </ul>
+                <div class="role-tags">
+                    <span class="skill-tag" style="font-size: 0.8rem;">Risk Management</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Fraud Prevention</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">SQL</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Data Analysis</span>
+                </div>
+            </div>
+
+            <!-- Experience 2 -->
+            <div class="timeline-item glass hidden">
+                <span class="role-date">Proyecto Académico / Personal</span>
+                <h3 class="role-title">Desarrollador Machine Learning</h3>
+                <div class="company-name">Predicción de Precios de Viviendas</div>
+                <p class="role-desc">
+                    Diseño y desarrollo de un sistema completo de Machine Learning para la estimación de precios
+                    inmobiliarios.
+                    El proyecto abarcó desde la recolección y limpieza de datos hasta el entrenamiento y validación del
+                    modelo.
+                </p>
+                <div class="role-tags">
+                    <span class="skill-tag" style="font-size: 0.8rem;">Python</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Pandas</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Scikit-Learn</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Data Preprocessing</span>
+                </div>
+            </div>
+
+            <!-- Experience 3 -->
+            <div class="timeline-item glass hidden">
+                <span class="role-date">2022</span>
+                <h3 class="role-title">Certificación Exam P</h3>
+                <div class="company-name">AMAT (Asociación Mexicana de Actuarios)</div>
+                <p class="role-desc">
+                    Acreditación en Fundamentos de Teoría de la Probabilidad, validando conocimientos sólidos en
+                    estadística matemática y cálculo de probabilidades aplicados a riesgos.
+                </p>
+                <div class="role-tags">
+                    <span class="skill-tag" style="font-size: 0.8rem;">Probabilidad</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Estadística</span>
+                    <span class="skill-tag" style="font-size: 0.8rem;">Cálculo</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Portafolio. Creado con &#9829; y Código.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
